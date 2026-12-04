@@ -22,6 +22,23 @@ A Python command-line application that helps users record, organize, and analyze
 - Python `datetime` module
 - Python `unittest` module
 
+## Screenshots
+
+### 1. Main Menu
+![Main Menu](screenshots/01-main-menu.png)
+
+### 2. Adding an Expense
+![Add Expense](screenshots/02-add-expense.png)
+
+### 3. Viewing All Expenses
+![View Expenses](screenshots/03-view-expenses.png)
+
+### 4. Expense Summary
+![Expense Summary](screenshots/04-expense-summary.png)
+
+### 5. Spending Threshold Warning
+![Threshold Warning](screenshots/05-threshold-warning.png)
+
 ## Project Structure
 
 ```text
@@ -31,6 +48,12 @@ Daily-Expense-Tracker/
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
+├── screenshots/
+│   ├── 01-main-menu.png
+│   ├── 02-add-expense.png
+│   ├── 03-view-expenses.png
+│   ├── 04-expense-summary.png
+│   └── 05-threshold-warning.png
 └── tests/
     └── test_expenses.py
 ```
